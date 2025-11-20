@@ -1,0 +1,621 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Your Church Name</title>
+  <meta name="description" content="Welcome to Your Church Name — worship, grow, serve." />
+  <meta name="keywords" content="church, worship, sermons, community" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a href="#home" class="logo" aria-label="Go to home">
+        <img src="images/logo.svg" alt="Your Church Logo" id="logo-img" />
+        <span class="church-name">Your Church Name</span>
+      </a>
+
+      <div class="header-right">
+        <div class="header-actions">
+          <button id="dark-toggle" aria-pressed="false" title="Toggle dark mode">🌙</button>
+          <!-- Language Selector -->
+          <div class="language-selector">
+            <label for="lang-select" class="hidden">Select Language</label>
+            <select id="lang-select">
+              <option value="en">English</option>
+              <option value="np">Nepali</option>
+              <option value="my">Burmese</option>
+              <option value="ja">Japanese</option>
+            </select>
+          </div>
+        </div>
+
+        <button id="nav-toggle" aria-controls="main-nav" aria-expanded="false" aria-label="Toggle navigation">☰</button>
+      </div>
+
+      <nav id="main-nav" class="main-nav" role="navigation" aria-label="Main Navigation" aria-hidden="true">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#vision">Vision</a></li>
+          <li><a href="#leadership">Leadership</a></li>
+          <li><a href="#ministries">Ministries</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#sermons">Sermons</a></li>
+          <li><a href="#events">Events</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="#members">Members</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" role="main">
+    <!-- Hero Section -->
+    <section id="home" class="hero" aria-label="Welcome">
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <h1>Welcome to <span class="accent">Your Church Name</span></h1>
+          <p class="lead">A welcoming community that loves God and serves people.</p>
+          <div class="hero-cta">
+            <a class="btn primary" href="#plan-visit">Plan Your Visit</a>
+            <a class="btn ghost" href="#sermons">Watch Sermons</a>
+            <a class="btn outline" href="#events">Events</a>
+          </div>
+          <p class="service-times">Sunday Worship: <strong>9:00 AM</strong> &amp; <strong>11:00 AM</strong></p>
+        </div>
+
+        <div class="hero-aside card">
+          <h4>Next Service</h4>
+          <p id="next-service">Sunday · 11:00 AM · Contemporary Worship</p>
+          <h4>Plan a Visit</h4>
+          <a class="btn small" href="#contact">Contact Us</a>
+          <h4>Live Stream</h4>
+          <a class="btn small ghost" href="#live">Watch Live</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section container">
+      <h2>About Us</h2>
+      <div class="grid about-grid">
+        <div>
+          <p>We are a community devoted to worship, discipleship, and serving our city. We value grace, truth, and relationship with Jesus Christ.</p>
+          <p><strong>What to expect:</strong> Friendly greeting, meaningful worship, clear Bible teaching, places for kids &amp; youth.</p>
+          <p class="muted small">Accessibility: wheelchair accessible entrances, hearing assistance available.</p>
+        </div>
+        <div>
+          <h3>Our Story</h3>
+          <p>Write 2–3 paragraphs here about your church history, founding, and milestones.</p>
+          <a class="btn ghost" href="#vision">Read our Vision</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Vision Section -->
+    <section id="vision" class="section alt-bg">
+      <div class="container">
+        <h2>Vision & Mission</h2>
+        <div class="cards">
+          <article class="card">
+            <h3>Vision</h3>
+            <p>To see lives transformed by the gospel across our city and beyond.</p>
+          </article>
+          <article class="card">
+            <h3>Mission</h3>
+            <p>Worship God, grow disciples, and serve our neighbors with compassion.</p>
+          </article>
+          <article class="card">
+            <h3>Values</h3>
+            <ul>
+              <li>Prayer</li>
+              <li>Scripture</li>
+              <li>Community</li>
+              <li>Mission</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Leadership Section -->
+    <section id="leadership" class="section container">
+      <h2>Leadership & Pastors</h2>
+      <div class="grid leaders-grid">
+        <article class="leader card">
+          <img src="images/pastor1.jpg" alt="Pastor Name" />
+          <h4>Pastor Jane Doe</h4>
+          <p class="muted">Lead Pastor</p>
+          <p>Short bio — passionate about preaching, discipleship, and pastoral care.</p>
+        </article>
+        <article class="leader card">
+          <img src="images/pastor2.jpg" alt="Youth Pastor" />
+          <h4>Pastor John Smith</h4>
+          <p class="muted">Youth Pastor</p>
+          <p>Leads youth ministry, events, and missions for teens.</p>
+        </article>
+        <article class="leader card">
+          <img src="images/pastor3.jpg" alt="Worship Pastor" />
+          <h4>Worship Pastor</h4>
+          <p class="muted">Worship & Arts</p>
+          <p>Leads worship ministry and creative arts.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Ministries Section -->
+    <section id="ministries" class="section alt-bg">
+      <div class="container">
+        <h2>Ministries</h2>
+        <div class="cards ministry-cards">
+          <article class="card">
+            <h3>Children</h3>
+            <p>Safe, fun programs for ages 0–12.</p>
+          </article>
+          <article class="card">
+            <h3>Youth</h3>
+            <p>Events, small groups, and discipleship for teens.</p>
+          </article>
+          <article class="card">
+            <h3>Prayer</h3>
+            <p>Weekly prayer meetings and pastoral care.</p>
+          </article>
+          <article class="card">
+            <h3>Outreach</h3>
+            <p>Local service projects and missions.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section container">
+      <h2>Worship Services</h2>
+      <div class="grid">
+        <div>
+          <h3>Sunday</h3>
+          <p>9:00 AM — Traditional Worship</p>
+          <p>11:00 AM — Contemporary Worship</p>
+        </div>
+        <div>
+          <h3>Midweek</h3>
+          <p>Wednesday Prayer &amp; Bible Study — 7:00 PM</p>
+          <p>Small groups — see events for details.</p>
+        </div>
+      </div>
+
+      <div id="plan-visit" class="plan-visit card">
+        <h3>Plan Your Visit</h3>
+        <p>We'd love to welcome you! Free parking, kids' classes, and a friendly welcome team.</p>
+        <a class="btn primary" href="#contact">Contact Us</a>
+      </div>
+    </section>
+
+    <!-- Live Stream Section -->
+    <section id="live" class="section alt-bg">
+      <div class="container">
+        <h2>Live Stream</h2>
+        <div class="video-wrap card">
+          <iframe src="https://www.youtube.com/embed/live_stream?channel=UC_x5XG1OV2P6uZZ5FSM9Ttw" title="Live stream" frameborder="0" allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sermons Section -->
+    <section id="sermons" class="section container">
+      <h2>Sermons & Media</h2>
+      <div class="sermon-controls">
+        <input id="sermon-search" type="search" placeholder="Search sermons..." />
+        <select id="sermon-filter">
+          <option value="">Filter by speaker</option>
+        </select>
+      </div>
+      <div class="sermon-list" id="sermon-list" aria-live="polite"></div>
+    </section>
+
+    <!-- Events Section -->
+    <section id="events" class="section alt-bg">
+      <div class="container">
+        <h2>Events</h2>
+        <div id="events-list" class="events-list"></div>
+      </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="section container">
+      <h2>Gallery</h2>
+      <div class="gallery-grid" id="gallery-grid"></div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section container">
+      <h2>Contact & Location</h2>
+      <div class="grid contact-grid">
+        <div>
+          <h3>Get in touch</h3>
+          <p>123 Church Street, Your City, Country</p>
+          <p>Phone: <a href="tel:+1234567890">+1 (234) 567-890</a></p>
+          <p>Email: <a href="mailto:office@yourchurch.org">office@yourchurch.org</a></p>
+
+          <form id="contact-form" class="contact-form" data-netlify="true" name="contact" method="POST" netlify-honeypot="bot-field" novalidate>
+            <input type="hidden" name="form-name" value="contact">
+            <p class="hidden"><label>Don’t fill: <input name="bot-field" /></label></p>
+
+            <label for="name">Full name</label>
+            <input id="name" name="name" type="text" required />
+
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" required />
+
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" required></textarea>
+
+            <button class="btn primary" type="submit">Send Message</button>
+          </form>
+        </div>
+
+        <div>
+          <h3>Map</h3>
+          <div class="map-placeholder card" role="img" aria-label="Map location placeholder">
+            <p>Replace this with your Google Maps iframe or other map provider.</p>
+          </div>
+
+          <h3>Service Times</h3>
+          <ul>
+            <li>Sunday 9:00 AM — Traditional</li>
+            <li>Sunday 11:00 AM — Contemporary</li>
+            <li>Wednesday 7:00 PM — Prayer & Bible Study</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Members Section -->
+    <section id="members" class="section container">
+      <h2>Members Area (demo)</h2>
+      <div class="card">
+        <form id="login-form">
+          <label for="member-email">Email</label>
+          <input id="member-email" type="email" required />
+          <label for="member-pass">Password</label>
+          <input id="member-pass" type="password" required />
+          <button class="btn" type="submit">Sign In</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-grid">
+      <div>
+        <img src="images/logo.svg" alt="Logo small" class="footer-logo" />
+        <p class="muted">Your Church Name · 123 Church Street · City</p>
+      </div>
+      <div>
+        <h4>Connect</h4>
+        <ul class="social-list">
+          <li><a href="#" aria-label="Facebook">Facebook</a></li>
+          <li><a href="#" aria-label="Twitter">Twitter</a></li>
+          <li><a href="#" aria-label="Instagram">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#privacy">Privacy</a></li>
+          <li><a href="#terms">Terms</a></li>
+          <li><a href="#sitemap">Sitemap</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container">
+      <p>&copy; <span id="year"></span> Your Church Name. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+// Nav toggle
+const navToggle = document.getElementById('nav-toggle');
+const mainNav = document.getElementById('main-nav');
+
+navToggle.addEventListener('click', () => {
+  const expanded = navToggle.getAttribute('aria-expanded') === 'true' || false;
+  navToggle.setAttribute('aria-expanded', !expanded);
+  mainNav.setAttribute('aria-hidden', expanded);
+  mainNav.classList.toggle('open');
+});
+
+// Dark mode toggle
+const darkToggle = document.getElementById('dark-toggle');
+darkToggle.addEventListener('click', () => {
+  document.body.classList.toggle('dark-mode');
+});
+
+// Update year
+document.getElementById('year').textContent = new Date().getFullYear();
+
+// ------------------------
+// Language Selection
+// ------------------------
+const translations = {
+  en: {
+    home: "Home",
+    about: "About",
+    vision: "Vision",
+    leadership: "Leadership",
+    ministries: "Ministries",
+    services: "Services",
+    sermons: "Sermons",
+    events: "Events",
+    gallery: "Gallery",
+    contact: "Contact",
+    members: "Members",
+    welcome: "Welcome to Your Church Name",
+    lead: "A welcoming community that loves God and serves people.",
+    planVisit: "Plan Your Visit",
+    watchSermons: "Watch Sermons",
+    eventsBtn: "Events"
+  },
+  np: {
+    home: "गृह",
+    about: "हाम्रोबारे",
+    vision: "दृष्टि",
+    leadership: "नेतृत्व",
+    ministries: "मन्त्रालयहरू",
+    services: "सेवाहरू",
+    sermons: "उपदेशहरू",
+    events: "कार्यक्रमहरू",
+    gallery: "ग्यालरी",
+    contact: "सम्पर्क",
+    members: "सदस्यहरू",
+    welcome: "तपाईंलाई हाम्रो चर्चमा स्वागत छ",
+    lead: "परमेश्वरलाई माया गर्ने र सेवा गर्ने समुदाय।",
+    planVisit: "भ्रमण योजना बनाउनुहोस्",
+    watchSermons: "उपदेशहरू हेर्नुहोस्",
+    eventsBtn: "कार्यक्रमहरू"
+  },
+  my: {
+    home: "မူလစာမျက်နှာ",
+    about: "အကြောင်း",
+    vision: "မြင်ကွင်း",
+    leadership: "ခေါင်းဆောင်မှု",
+    ministries: "ဝန်ဆောင်မှုများ",
+    services: "ဝန်ဆောင်မှုများ",
+    sermons: "တော်လှန်ချက်များ",
+    events: "ပွဲများ",
+    gallery: "ဂျယ်လီရီ",
+    contact: "ဆက်သွယ်ရန်",
+    members: "အသင်းဝင်များ",
+    welcome: "ကျွန်ုပ်တို့၏ဘုရားကျောင်းသို့ကြိုဆိုပါသည်",
+    lead: "သခင်ကိုချစ်ပြီးလူများကိုဝန်ဆောင်မှုလုပ်သောအသိုင်းအဝိုင်း။",
+    planVisit: "လည်ပတ်ရန်အစီအစဉ်",
+    watchSermons: "တော်လှန်ချက်များကိုကြည့်ပါ",
+    eventsBtn: "ပွဲများ"
+  },
+  ja: {
+    home: "ホーム",
+    about: "私たちについて",
+    vision: "ビジョン",
+    leadership: "リーダーシップ",
+    ministries: "ミニストリー",
+    services: "サービス",
+    sermons: "説教",
+    events: "イベント",
+    gallery: "ギャラリー",
+    contact: "連絡先",
+    members: "メンバー",
+    welcome: "あなたの教会へようこそ",
+    lead: "神を愛し人々に奉仕するコミュニティです。",
+    planVisit: "訪問の計画",
+    watchSermons: "説教を見る",
+    eventsBtn: "イベント"
+  }
+};
+
+const languageSelector = document.createElement('div');
+languageSelector.className = 'language-selector';
+languageSelector.innerHTML = `<select id="lang-select">
+  <option value="en">English</option>
+  <option value="np">Nepali</option>
+  <option value="my">Burmese</option>
+  <option value="ja">Japanese</option>
+</select>`;
+document.body.appendChild(languageSelector);
+
+const langSelect = document.getElementById('lang-select');
+
+langSelect.addEventListener('change', () => {
+  const lang = langSelect.value;
+  const t = translations[lang];
+
+  // Update nav
+  const navLinks = mainNav.querySelectorAll('li a');
+  navLinks[0].textContent = t.home;
+  navLinks[1].textContent = t.about;
+  navLinks[2].textContent = t.vision;
+  navLinks[3].textContent = t.leadership;
+  navLinks[4].textContent = t.ministries;
+  navLinks[5].textContent = t.services;
+  navLinks[6].textContent = t.sermons;
+  navLinks[7].textContent = t.events;
+  navLinks[8].textContent = t.gallery;
+  navLinks[9].textContent = t.contact;
+  navLinks[10].textContent = t.members;
+
+  // Update hero
+  document.querySelector('.hero-content h1').textContent = t.welcome;
+  document.querySelector('.hero-content .lead').textContent = t.lead;
+  document.querySelector('.hero-cta a.btn.primary').textContent = t.planVisit;
+  document.querySelector('.hero-cta a.btn.ghost').textContent = t.watchSermons;
+  document.querySelector('.hero-cta a.btn.outline').textContent = t.eventsBtn;
+});
+/* Reset & basic styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  transition: all 0.3s ease;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background-color: #f3f5f9;
+  color: #333;
+  cursor: default;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  cursor: pointer;
+}
+
+button {
+  cursor: pointer;
+}
+
+/* Header */
+.site-header {
+  background-color: #fff;
+  padding: 1rem 0;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo img {
+  height: 50px;
+}
+
+.main-nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+}
+
+.main-nav li a {
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+}
+
+.main-nav li a:hover {
+  background-color: #e0e4ec;
+}
+
+/* Hero */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  padding: 3rem 1rem;
+}
+
+.hero .btn {
+  margin-right: 0.5rem;
+}
+
+/* Sections */
+.section {
+  padding: 3rem 1rem;
+}
+
+.alt-bg {
+  background-color: #e9edf5;
+}
+
+/* Cards */
+.card {
+  background-color: #fff;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+  border: none;
+  background-color: #0077cc;
+  color: #fff;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #005fa3;
+}
+
+/* Forms */
+input, textarea, select {
+  width: 100%;
+  padding: 0.5rem;
+  margin-bottom: 1rem;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  transition: border-color 0.3s ease;
+}
+
+input:focus, textarea:focus, select:focus {
+  border-color: #0077cc;
+  outline: none;
+}
+
+/* Footer */
+.site-footer {
+  background-color: #fff;
+  padding: 2rem 1rem;
+  margin-top: 3rem;
+  color: #666;
+}
+
+.footer-grid {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+/* Language Selector */
+.language-selector {
+  position: fixed;
+  top: 10px;
+  right: 10px;
+  background: #fff;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+  cursor: pointer;
+  z-index: 200;
+}
+
+.language-selector select {
+  border: none;
+  font-weight: bold;
+  background: none;
+  cursor: pointer;
+}
